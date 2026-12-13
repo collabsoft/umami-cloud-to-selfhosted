@@ -1,0 +1,7 @@
+# Never commit a real export or the SQL made from it: they contain your visitors' data.
+*.zip
+*.csv
+out/
+*.sql
+__pycache__/
+*.pyc
